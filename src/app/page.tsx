@@ -256,7 +256,7 @@ export default function Home() {
                 <Tooltip 
                   contentStyle={{ backgroundColor: 'var(--bg-secondary)', borderColor: 'var(--glass-border)', borderRadius: '12px' }}
                   itemStyle={{ color: 'var(--text-primary)' }}
-                  formatter={(value: number) => formatCurrency(value)}
+                  formatter={(value: any) => typeof value === 'number' ? formatCurrency(value) : value}
                   labelFormatter={(label) => `Age: ${label}`}
                 />
                 <ReferenceLine y={fireNumber} label={{ position: 'top', value: 'FIRE Goal', fill: 'var(--accent-secondary)' }} stroke="var(--accent-secondary)" strokeDasharray="3 3" />
