@@ -19,9 +19,6 @@ export default function RootLayout({
       <body className={inter.className}>
         <nav>
           <div className="nav-brand gradient-text">FIRE Calc</div>
-          <div>
-            <button style={{ padding: "8px 16px", fontSize: "0.9rem" }}>Login</button>
-          </div>
         </nav>
         {children}
       </body>
